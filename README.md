@@ -19,9 +19,9 @@ Building projects, automations, and experiments. This README refreshes itself wi
 ## Snapshot
 
 - Profile: [https://github.com/rtk-rnjn](https://github.com/rtk-rnjn)
-- Last update: 2026-12-29 19:27 UTC
-- Moon phase right now: 🌗 (72.71% through the lunar cycle)
-- Year progress (2026): 99.40% `████████████████████████`
+- Last update: 2026-12-30 01:02 UTC
+- Moon phase right now: 🌗 (73.50% through the lunar cycle)
+- Year progress (2026): 99.46% `████████████████████████`
 
 ## Weather Feed
 
@@ -31,7 +31,7 @@ Building projects, automations, and experiments. This README refreshes itself wi
 
 - City: Greater Noida
 - Condition: Clear sky
-- Temperature: 9.5 C
+- Temperature: 7.1 C
 </details>
 
 ## News Feed
